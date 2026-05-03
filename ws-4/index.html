@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="styles.css" />
+    <title>Workshop 4: Footer</title>
+  </head>
+  <body>
+    <footer class="bg-slate-950 px-6 py-10 text-slate-100">
+      <div
+        class="mx-auto max-w-6xl pt-8 flex md:justify-between flex-col gap-8 border-t border-white/10 md:flex-row"
+      >
+        <div class="max-w-sm">
+          <p class="text-lg font-bold text-white">Array-a Tailwind Workshop</p>
+          <p class="text-sm text-slate-500 mt-3 leading-6">
+            ฝึกจากชิ้น UI พื้นฐานให้คล่องก่อนขยับไป workshop ที่มี layout
+            ซับซ้อนขึ้น
+          </p>
+        </div>
+        <div
+          class="grid sm:grid-cols-2 md:grid-cols-3 gap-2 text-sm text-slate-400"
+        >
+          <div>
+            <p class="font-semibold text-white">Workshop</p>
+            <div class="flex-col gap-2 mt-3">
+              <a class="hover:text-white" href="#">Header</a>
+              <a class="hover:text-white" href="#">Card</a>
+              <a class="hover:text-white" href="#">Sidebar</a>
+            </div>
+          </div>
+          <div>
+            <p class="font-semibold text-white">Resources</p>
+            <div class="flex-col gap-2 mt-3">
+              <a class="hover:text-white" href="#">Tailwind Basics</a>
+              <a class="hover:text-white" href="#">Component Patterns</a>
+              <a class="hover:text-white" href="#">Responsive Notes</a>
+            </div>
+          </div>
+          <div>
+            <p class="font-semibold text-white">Support</p>
+            <div class="flex-col gap-2 mt-3">
+              <a class="hover:text-white" href="#">FAQ</a>
+              <a class="hover:text-white" href="#">Community</a>
+              <a class="hover:text-white" href="#">Contact</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div class="flex h-[120px] items-center justify-center">
+      <a
+        href="../index.html"
+        class="rounded-md bg-[#0f3a76] px-3.5 py-3.5 font-bold text-white no-underline"
+      >
+        กลับหน้าหลัก
+      </a>
+    </div>
+  </body>
+</html>
